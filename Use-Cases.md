@@ -44,7 +44,7 @@ This page presents the **Profile/Login** feature’s use case, demonstrating how
 ---
 
 ## Related Feature
-[Feature 2 – Profile/Login](https://github.com/Azim09/StudySmart/issues/5)
+[Feature - Profile/Login](https://github.com/Azim09/StudySmart/issues/2)
 
 ---
 
